@@ -1,0 +1,15 @@
+{
+  "name": "app-factory",
+  "version": "0.1.0",
+  "private": true,
+  "packageManager": "pnpm@9.0.0",
+  "scripts": {
+    "dev:transfer-dashboard": "pnpm --filter transfer-dashboard dev",
+    "new-app": "ts-node --transpile-only scripts/new-app.ts",
+    "lint": "echo 'Add linting per package'"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.0",
+    "ts-node": "^10.9.2"
+  }
+}
